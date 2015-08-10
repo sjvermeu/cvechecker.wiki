@@ -1,6 +1,8 @@
 ## Releases
 
-Intermediate releases (X.Y.DATE) and final releases (X.Y) for cvechecker are made available on github. You can download the tarball and follow the installation instructions. 
+Intermediate releases (X.Y.DATE) and final releases (X.Y) for cvechecker are made available on github. You can download the tarball and follow the installation instructions.
+
+- [cvechecker 3.5 (tar.gz)](https://raw.githubusercontent.com/wiki/sjvermeu/cvechecker/releases/cvechecker-3.5.tar.gz)
 
 ## Git instructions
 

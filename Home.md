@@ -6,7 +6,7 @@ The tool however needs your help as well. The most work is to tell cvechecker ho
 
 ## Current release
 
-The current stable release is 3.5, released on 2013/09/30.
+The current stable release is [3.5](https://raw.githubusercontent.com/wiki/sjvermeu/cvechecker/releases/cvechecker-3.5.tar.gz), released on 2013/09/30.
 
 ## Planned releases
 

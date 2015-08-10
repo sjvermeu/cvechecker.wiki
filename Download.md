@@ -1,6 +1,6 @@
 ## Releases
 
-Intermediate releases (X.Y.DATE) and final releases (X.Y) for cvechecker are made available on github. You can download the tarball and follow the installation instructions.
+Intermediate releases (X.Y.DATE) and final releases (X.Y) for cvechecker are made available on github. You can download the tarball and follow the [[installation instructions|Installation]].
 
 - [cvechecker 3.5 (tar.gz)](https://raw.githubusercontent.com/wiki/sjvermeu/cvechecker/releases/cvechecker-3.5.tar.gz)
 
@@ -17,4 +17,4 @@ Next, inside this folder, execute the following git clone command:
     ~$ cd gitrepos/
     ~$ git clone git://github.com/sjvermeu/cvechecker.git
 
-You can then build the package as per the installation instructions. 
+You can then build the package as per the [[installation instructions|Installation]]. 

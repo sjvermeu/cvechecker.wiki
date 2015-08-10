@@ -1,6 +1,6 @@
 ## Gentoo Linux
 
-I have my own overlay for Gentoo available at github. However, this overlay is extremely experimental so I suggest you just take the app-admin/cvechecker and put it in your own overlay.
+I have my own overlay for Gentoo available at [github](http://github.com/sjvermeu/gentoo.overlay). However, this overlay is extremely experimental so I suggest you just take the app-admin/cvechecker and put it in your own overlay.
 
 Once available in an overlay, you can emerge cvechecker to get the software installed. Next you need to add whatever user you will use for the checks to the cvechecker group:
 
@@ -14,7 +14,7 @@ Finally, switch to this user, set cvechecker as the primary group, set the umask
     ~$ cvechecker -i
     ~$ pullcves pull
 
-The tool is now ready to be used (cfr. documentation).
+The tool is now ready to be used (cfr. [[documentation|Documentation]]).
 
 ## Debian
 
@@ -54,4 +54,4 @@ Install the binaries and files at the right locations:
 
 The make postinstall is needed to correct permissions on directories and create the cvechecker group. It is not part of the regular make install process as not all distributions or users are happy if such changes are made at that phase.
 
-From this point onward, you can follow the instructions as positioned within the documentation (user guide). 
+From this point onward, you can follow the instructions as positioned within the [[documentation|Documentation]] (user guide). 

@@ -40,7 +40,9 @@ cvechecker can be installed simply with apk add cvechecker.
 
 If you use a source tarball (as downloadable from this site), extract the tarball.
 
-If you use the Git build, first run autoreconf --force --install from within the pulled repository location.
+If you use the Git build, first run the following command from within the pulled repository location:
+
+    ~$ autoreconf --force --install 
 
 Next, run the standard configuration directives (change the --enable-* arguments as needed for your system):
 

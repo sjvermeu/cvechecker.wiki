@@ -1,6 +1,6 @@
 ## Gentoo Linux
 
-I have my own overlay for Gentoo available at [github](http://github.com/sjvermeu/gentoo.overlay). However, this overlay is extremely experimental so I suggest you just take the app-admin/cvechecker and put it in your own overlay.
+I have my own overlay for Gentoo available at [github](http://github.com/sjvermeu/gentoo.overlay). However, this overlay is extremely experimental so I suggest you just take the `app-admin/cvechecker` and put it in your own overlay.
 
 Once available in an overlay, you can emerge cvechecker to get the software installed. Next you need to add whatever user you will use for the checks to the cvechecker group:
 

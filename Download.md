@@ -2,7 +2,7 @@
 
 Intermediate releases (X.Y.DATE) and final releases (X.Y) for cvechecker are made available on github. You can download the tarball and follow the [[installation instructions|Installation]].
 
-- [cvechecker 3.6 (tar.gz)](https://raw.githubusercontent.com/wiki/sjvermeu/cvechecker/releases/cvechecker-3.6.tar.gz)
+- [cvechecker 3.7 (tar.gz)](https://raw.githubusercontent.com/wiki/sjvermeu/cvechecker/releases/cvechecker-3.7.tar.gz)
 
 ## Git instructions
 

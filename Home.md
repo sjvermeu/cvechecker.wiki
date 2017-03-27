@@ -6,14 +6,15 @@ The tool however needs your help as well. The most work is to tell cvechecker ho
 
 ## Current release
 
-The current stable release is [3.7](https://raw.githubusercontent.com/wiki/sjvermeu/cvechecker/releases/cvechecker-3.7.tar.gz), released on 2017/03/01.
+The current stable release is [3.8](https://raw.githubusercontent.com/wiki/sjvermeu/cvechecker/releases/cvechecker-3.8.tar.gz), released on 2017/03/27.
 
 ## Release history
 
-The changelog for the cvechecker tool can be consulted [online](https://github.com/sjvermeu/cvechecker/blob/master/ChangeLog).
+The changelog for the cvechecker tool can be consulted [online](https://github.com/sjvermeu/cvechecker/blob/master/ChangeLog), which is a manual ChangeLog file. Another approach is to see the git commit log, also available [online](https://github.com/sjvermeu/cvechecker/commits/master).
 
 Release history:
 
+- 2017/03/27 - cvechecker 3.8
 - 2017/03/01 - cvechecker 3.7
 - 2015/11/07 - cvechecker 3.6
 - 2013/09/30 - cvechecker 3.5

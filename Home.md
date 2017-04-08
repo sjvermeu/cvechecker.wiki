@@ -10,7 +10,9 @@ The current stable release is [3.8](https://raw.githubusercontent.com/wiki/sjver
 
 ## Release history
 
-The changelog for the cvechecker tool can be consulted [online](https://github.com/sjvermeu/cvechecker/blob/master/ChangeLog), which is a manual ChangeLog file. Another approach is to see the git commit log, also available [online](https://github.com/sjvermeu/cvechecker/commits/master).
+The changelog for the cvechecker tool is available through the [git commit log](https://github.com/sjvermeu/cvechecker/commits/master).
+
+Up to the 3.8 release a manual [ChangeLog file](https://github.com/sjvermeu/cvechecker/blob/master/ChangeLog) was in use (alongside the git commit log since the use of Git). This one will not be maintained anymore and is kept for historical reference. 
 
 Release history:
 

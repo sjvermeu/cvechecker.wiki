@@ -40,6 +40,9 @@ cvechecker can be installed simply with apk add cvechecker.
 
 If you use a source tarball (as downloadable from this site), extract the tarball.
 
+Make sure that you have the following dependencies installed on your system
+    sqlite3 libconfig-dev libsqlite3-dev autoconf xsltproc
+
 If you use the Git build, first run the following command from within the pulled repository location:
 
     ~$ autoreconf --force --install 

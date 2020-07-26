@@ -6,7 +6,7 @@ The tool however needs your help as well. The most work is to tell cvechecker ho
 
 ## Current release
 
-The current stable release is [3.9](https://github.com/sjvermeu/cvechecker/archive/v3.9.tar.gz), released on 2018/09/09.
+The current stable release is [4.0](https://github.com/sjvermeu/cvechecker/archive/cvechecker-4.0.tar.gz), released on 2020/07/26.
 
 ## Release history
 
@@ -16,6 +16,7 @@ Up to the 3.8 release a manual [ChangeLog file](https://github.com/sjvermeu/cvec
 
 Release history:
 
+- 2020/07/26 - cvechecker 4.0
 - 2018/09/09 - cvechecker 3.9
 - 2017/03/27 - cvechecker 3.8
 - 2017/03/01 - cvechecker 3.7

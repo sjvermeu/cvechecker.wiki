@@ -36,6 +36,10 @@ There is no package for NetBSD yet, but I am informed that you need to install t
 
 cvechecker can be installed simply with apk add cvechecker.
 
+## Fedora
+
+cvechecker can be installed simply with `dnf install cvechecker`.
+
 ## Manual (any Linux distribution)
 
 If you use a source tarball (as downloadable from this site), extract the tarball.

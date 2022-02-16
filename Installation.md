@@ -57,7 +57,7 @@ Next, run the standard configuration directives (change the --enable-* arguments
     ~$ ./configure --enable-sqlite3 --enable-mysql
     ~$ make
 
-Install the binaries and files at the right locations:
+Install the binaries and files at the right locations(Maybe requires sudo):
 
     ~# make install
     ~# make postinstall
